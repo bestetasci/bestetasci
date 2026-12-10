@@ -1,6 +1,6 @@
 ### Hi, I'm Beste 👋
 
-Joint PhD student at [Helmholtz Munich](https://www.helmholtz-munich.de/), supervised by **Eric Schulz** ([Institute for Human-Centered AI](https://hcai-munich.com/index.html)) and **Steffen Schneider** ([Dynamical Inference Lab](https://dynamical-inference.ai/)).
+Joint PhD student at [Helmholtz Munich](https://www.helmholtz-munich.de/), supervised by **Eric Schulz** at the [Institute for Human-Centered AI](https://hcai-munich.com/index.html) and **Steffen Schneider** at the [Dynamical Inference Lab](https://dynamical-inference.ai/).
 
 🔬 **Research:** mechanistic interpretability of foundation models as cognitive model organisms
 
